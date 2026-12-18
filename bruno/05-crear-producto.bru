@@ -1,0 +1,15 @@
+meta {
+  name: Crear producto
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/productos
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nombre": "Arroz 1kg", "categoria_id": 1, "precio": 4.50, "stock": 100}
+}

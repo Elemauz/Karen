@@ -1,0 +1,15 @@
+meta {
+  name: Venta con stock insuficiente
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/ventas
+  body: json
+  auth: none
+}
+
+body:json {
+  {"items": [{"producto_id": 1, "cantidad": 99999}]}
+}

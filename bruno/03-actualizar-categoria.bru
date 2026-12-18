@@ -1,0 +1,15 @@
+meta {
+  name: Actualizar categoria
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{baseUrl}}/categorias/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nombre": "Abarrotes y despensa"}
+}

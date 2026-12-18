@@ -1,0 +1,15 @@
+meta {
+  name: Registrar venta
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/ventas
+  body: json
+  auth: none
+}
+
+body:json {
+  {"items": [{"producto_id": 1, "cantidad": 2}, {"producto_id": 2, "cantidad": 1}]}
+}

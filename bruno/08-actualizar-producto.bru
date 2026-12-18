@@ -1,0 +1,15 @@
+meta {
+  name: Actualizar producto
+  type: http
+  seq: 8
+}
+
+put {
+  url: {{baseUrl}}/productos/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nombre": "Arroz 1kg", "categoria_id": 1, "precio": 4.80, "stock": 100}
+}

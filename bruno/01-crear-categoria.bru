@@ -1,0 +1,15 @@
+meta {
+  name: Crear categoria
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/categorias
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nombre": "Abarrotes"}
+}
